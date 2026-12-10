@@ -1,0 +1,77 @@
+@font-face {
+    font-family: "LemonMilk";
+    src: url(fonts/LEMONMILK-Regular.otf);
+}
+
+.logoMenu {
+    display: block;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+}
+
+#cabeceraInicio {
+    background-color: rgb(241, 237, 237);
+}
+
+#menuNavegacion {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+    padding: 8px 16px;
+}
+
+.elementosNavegacion {
+    font-family: LemonMilk;
+    font-weight: bold;
+    padding: 0;
+    transition: ease-out 0.7s;
+    
+}
+
+.elementosNavegacion:hover {
+    font-family: LemonMilk;
+    padding: 0;
+    transform: scale(1.2);
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+}
+
+option {
+    padding-top: 0px;
+}
+
+.enlaces {
+    color: black;   
+}
+
+.peliculaDestacadaSemanal {
+    margin-top: 100px;
+    margin-left: 250px; 
+    padding: 0;
+    width: 750px;
+    height: 450px; 
+    border: 1px solid;
+    border-style: dashed;
+    border-color: black;
+}
+
+#peliculaYSinopsis {
+    display: flex;
+    gap: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#sinopsisSemanal {
+    font-size: large;
+    position: absolute;
+    width: 600px;
+    transform: translate(50px, 200px);
+
+}
