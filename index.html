@@ -4,12 +4,14 @@
         <title>Nexflix - Inicio</title>
         <meta name="author" content="Óscar, Sebastián, Diego Corbacho">
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <header>
+        <header id="cabeceraInicio">
             <div>
                 <nav id="menuNavegacion">
+                    <!--
                     <table>
                         <tr>
                             <td><a href="index.html"><img class="logoMenu" src="images/logo.png" alt="Logo Página Principal"></a></td>
@@ -18,16 +20,25 @@
                             <td class="elementosNavegacion"><a class="enlaces" href="generos/seleccionarGeneros.html">Géneros</a></td>
                         </tr>
                     </table>
+                    -->
+                    
+                    <span><a href="index.html"><img class="logoMenu" src="images/logo.png" alt="Logo Página Principal"></a></span>
+                    <span class="elementosNavegacion"><a class="enlaces" href="destacadas.html">Destacadas</a></span><br>
+                    <span class="elementosNavegacion"><a class="enlaces" href="mejorValoradas.html">Mejor Valoradas</a></span><br>
+                    <span class="elementosNavegacion"><a class="enlaces" href="generos/seleccionarGeneros.html">Géneros</a></span><br>
                 </nav>
             </div>
         </header>
         <main>
-            <div class="peliculaDestacadaSemanal">
-                <img src="images/peliPrueba.jpg" alt="PeliculaDestacadaPrueba" style="object-fit: cover; width: 100%; height: 100%;">
-            </div>
-            <div>
-                
-            </div>
+            <section id="peliculaYSinopsis">
+                <div class="peliculaDestacadaSemanal">
+                    <img src="images/peliPrueba.jpg" alt="PeliculaDestacadaPrueba" style="object-fit: cover; width: 100%; height: 100%;">
+                </div>
+                <div>
+                    <p id="sinopsisSemanal">Sinopsis: La malvada Primera Orden se ha vuelto más poderosa y tiene contra las cuerdas a la Resistencia, liderada por la General Leia Organa (Carrie Fisher). El piloto Poe Dameron (Oscar Isaac) encabeza una misión para intentar destruir un acorazado de la Primera Orden. Mientras tanto, la joven Rey (Daisy Ridley) tendrá que definir su futuro y su vocación, y el viejo jedi Luke Skywalker (Mark Hamill) revaluar el significado de su vida. (FILMAFFINITY)</p>
+                    
+                </div>
+            </section>
         </main>
     </body>
 </html>
